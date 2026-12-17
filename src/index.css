@@ -1,0 +1,242 @@
+@charset "UTF-8";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Hanken Grotesk", Arial, sans-serif;
+  background-color: #262626;
+  color: #d9d9d9;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+h1 {
+  font-size: 20px;
+  font-weight: normal;
+  color: #f9f4da;
+}
+
+h2 {
+  display: flex;
+  font-size: 14px;
+  font-weight: normal;
+  color: #8e8e8e;
+  margin-top: 4px;
+}
+
+span {
+  display: inline-block;
+  color: #f9f4da;
+  background-color: #323232;
+  font-size: 18px;
+  padding: 8px;
+  margin: 36px 2px;
+  width: 40px;
+  height: 40px;
+  text-align: center;
+  border-bottom: 1px solid #f9f4da;
+}
+
+.header {
+  margin-top: 73px;
+  font-family: "Hanken Grotesk", Arial, sans-serif;
+  background-color: #262626;
+  color: #d9d9d9;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  max-width: 352px;
+  text-align: center;
+}
+
+.win-status {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: #10a95b;
+  width: 352px;
+  height: 59px;
+  margin-top: 20px;
+  border-radius: 5px;
+}
+
+.win-status p {
+  margin: 0;
+}
+
+.lose-status {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: #ba2a2a;
+  width: 352px;
+  height: 59px;
+  margin-top: 20px;
+  border-radius: 5px;
+}
+
+.lose-status p {
+  margin: 0;
+}
+
+.playing-status {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: #7a5ea7;
+  width: auto;
+  padding: 15px;
+  height: 59px;
+  margin-top: 20px;
+  border-radius: 5px;
+}
+
+.playing-status {
+  margin: 0;
+}
+
+.avenger-tile {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  height: 35px;
+  width: auto;
+  padding: 12px;
+  margin: 2px 1px;
+  border-radius: 7px;
+}
+
+.avenger-tile-dead::before {
+  content: "💀";
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: inherit;
+  background-color: rgba(0, 0, 0, 0.7);
+  font-size: 0.85rem;
+}
+
+.allies {
+  margin-top: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 270px;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.keyboard {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 64px;
+  max-width: 600px;
+}
+
+.keyboard > button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.keyboard-button-neutral {
+  all: unset;
+  background-color: #fcba29;
+  color: #1e1e1e;
+  text-align: center;
+  height: 40px;
+  width: 40px;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 5px;
+  outline: 1px solid white;
+  margin: 8px;
+  cursor: pointer;
+}
+
+.keyboard-button-correct {
+  all: unset;
+  background-color: #10a95b;
+  color: #1e1e1e;
+  text-align: center;
+  height: 40px;
+  width: 40px;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 5px;
+  outline: 1px solid white;
+  margin: 8px;
+  cursor: pointer;
+}
+
+.keyboard-button-wrong {
+  all: unset;
+  background-color: #ec5d49;
+  color: #1e1e1e;
+  text-align: center;
+  height: 40px;
+  width: 40px;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 5px;
+  outline: 1px solid white;
+  margin: 8px;
+  cursor: pointer;
+}
+
+.word {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+}
+
+.new-game {
+  all: unset;
+  margin-top: 36px;
+  width: 228px;
+  height: 40px;
+  text-align: center;
+  background-color: #11b5e5;
+  color: #1e1e1e;
+  border-radius: 5px;
+  outline: #d7d7d7 solid 1px;
+  cursor: pointer;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.letter-wrong {
+  color: #EC5D49;
+}

@@ -20,7 +20,7 @@ Built with React and Vite, the application combines interactive gameplay, dynami
 ## ◈ Preview
 
 <p align="center">
-  <img src="./screenshots/activeGame.png" width="100%" />
+  <img src="./screenshots/activeGame.png" width="50%" />
 </p>
 
 <p align="center">

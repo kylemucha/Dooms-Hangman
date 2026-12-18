@@ -20,9 +20,12 @@ Built with React and Vite, the application combines interactive gameplay, dynami
 ## ◈ Preview
 
 <p align="center">
-  <img src="./screenshots/activeGame.png" width="32%" alt="Active gameplay" />
-  <img src="./screenshots/winGame.png" width="32%" alt="Victory screen" />
-  <img src="./screenshots/lostGame.png" width="32%" alt="Defeat screen" />
+  <img src="./screenshots/activeGame.png" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./screenshots/winGame.png" width="49%" />
+  <img src="./screenshots/lostGame.png" width="49%" />
 </p>
 
 

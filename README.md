@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# doom's hangman.
+# Doom's Hangman.
 
 Guess the word. Save the Avengers. Defeat Doom.
 
@@ -19,9 +19,12 @@ Built with React and Vite, the application combines interactive gameplay, dynami
 
 ## ◈ Preview
 
-![Doom's Hangman Application Preview](./screenshots/activeGame.png)
-![Doom's Hangman Application Preview](./screenshots/winGame.png)
-![Doom's Hangman Application Preview](./screenshots/lostGame.png)
+<p align="center">
+  <img src="./screenshots/activeGame.png" width="32%" alt="Active gameplay" />
+  <img src="./screenshots/winGame.png" width="32%" alt="Victory screen" />
+  <img src="./screenshots/lostGame.png" width="32%" alt="Defeat screen" />
+</p>
+
 
 ## ◈ Features
 
